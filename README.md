@@ -1,4 +1,4 @@
-# Hi there 👋 I'm Nikhil Verma
+# Hi there👋 I'm Nikhil Verma
 
 ## Data Engineer | Python Developer | AWS Cloud
 
@@ -6,13 +6,10 @@ I'm a Data Engineer with 5+ years of experience building scalable cloud-native d
 
 Currently I design and develop ETL pipelines, data warehouses, metadata-driven ingestion frameworks, and AI-powered solutions that help transform enterprise manufacturing data into business insights.
 
----
-
 ## 🚀 Tech Stack
 
 ### Languages
 - Python
-- SQL
 - Java
 - Bash
 
