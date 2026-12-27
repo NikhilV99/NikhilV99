@@ -1,7 +1,6 @@
 # Nikhil Verma
 
 **Data Engineer | Python Developer | AWS & Azure Cloud**
----
 
 ## 👋 About Me
 
