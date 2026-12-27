@@ -1,10 +1,6 @@
 # Nikhil Verma
 
 **Data Engineer | Python Developer | AWS & Azure Cloud**
-
-Mumbai | nikhil.nverma@outlook.com | +91 9987718335  
-[LinkedIn](www.linkedin.com/in/nikhil-nverma) | [Credly](#)
-
 ---
 
 ## 👋 About Me
